@@ -13,7 +13,7 @@ Parçalarınız, ayarlarınız ve ilerlemeniz yalnız kendi tarayıcınızda sak
 
 - Üç gitar (klasik, akustik, elektro), darbuka, kajon, bendir ve bateri için üç boyutlu çalışma ortamı
 - Türküler, çok sesli gitar düzenlemeleri ve yüzü aşkın teknik çalışma
-- Bas gitar, piyano, yaylılar ve dört saksafonla kendiliğinden düzenleme
+- Bas gitar, piyano, yaylılar, nefesliler, korno ve timpaniyle kendiliğinden düzenleme; sadeden senfoniğe dört basamak
 - Akort aleti, mikrofonla dinleme, ezber modu, MP3 çıktısı
 - Kendi PDF tablarınızı içe aktarma
 
@@ -23,7 +23,7 @@ Ses kayıtları:
 
 - Klasik gitar: University of Iowa Musical Instrument Samples (tonejs-instruments düzenlemesi, CC BY 3.0)
 - Akustik ve elektro gitar, bas gitar, bateri: Karoryfer Samples (Shinyguitar, Black And Green Guitars, Black And Blue Basses, Big Rusty Drums, Swirly Drums; CC0)
-- Keman, viyola ve çello: Versilian Studios, VSCO 2 Community Edition (CC0)
+- Keman, viyola, çello, kontrbas, korno, flüt, obua ve timpani: Versilian Studios, VSCO 2 Community Edition (CC0)
 - Tenor saksafon, piyano, darbuka, kajon, bendir: Versilian Community Sample Library (CC0)
 - Soprano, alto ve bariton saksafon: MTG Solo Saxophones, Music Technology Group, Universitat Pompeu Fabra; sfz düzenlemesi kinwie (CC BY 4.0)
 
