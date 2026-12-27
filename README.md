@@ -13,7 +13,7 @@ Parçalarınız, ayarlarınız ve ilerlemeniz yalnız kendi tarayıcınızda sak
 
 - Üç gitar (klasik, akustik, elektro), darbuka, kajon, bendir ve bateri için üç boyutlu çalışma ortamı
 - Türküler, çok sesli gitar düzenlemeleri ve yüzü aşkın teknik çalışma
-- Bas gitar, piyano, yaylılar, nefesliler, korno ve timpaniyle kendiliğinden düzenleme; sadeden senfoniğe dört basamak
+- Otomatik Düzenle: bas gitar, piyano, yaylılar, nefesliler, korno ve timpaniyle dört düzeni (Sade, Dengeli, Zengin, Senfonik) tek basışta kurar; her düzendeki değişiklik ayrı saklanır
 - Akort aleti, mikrofonla dinleme, ezber modu, MP3 çıktısı
 - Kendi PDF tablarınızı içe aktarma
 
